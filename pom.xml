@@ -82,10 +82,33 @@
     <!-- 使用 aliyun 的 Maven 源，提升下载速度 -->
     <repositories>
         <repository>
+            <id>xlingdata-private</id>
+            <url>http://jenkins.xlingdata.com:8081/repository/maven-public</url>
+            <!-- 关键配置：明确允许 releases 和 snapshots -->
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+                <updatePolicy>always</updatePolicy> <!-- 对于 snapshot 建议设置为 always 或 interval:0 -->
+            </snapshots>
+        </repository>
+        <repository>
             <id>central</id>
             <url>https://repo1.maven.org/maven2/</url>
         </repository>
 
     </repositories>
+
+    <pluginRepositories>
+        <pluginRepository>
+            <id>xlingdata-private</id>
+            <url>http://jenkins.xlingdata.com:8081/repository/maven-public</url>
+        </pluginRepository>
+        <pluginRepository>
+            <id>central</id>
+            <url>https://repo1.maven.org/maven2/</url>
+        </pluginRepository>
+    </pluginRepositories>
 
 </project>

@@ -5,7 +5,8 @@
     <parent>
         <artifactId>yudao-module-gis</artifactId>
         <groupId>cn.iocoder.boot</groupId>
-        <version>1.6.1-snapshot</version>
+        <version>${revision}</version>
+        <relativePath>../pom.xml</relativePath>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
