@@ -46,18 +46,18 @@ spring:
       primary: master
       datasource:
         master:
-          name: mini_twin
+          name: test_twin
           #          name: ruoyi-vue-pro-flowable
           url: jdbc:mysql://dev.xlingdata.com:3306/${spring.datasource.dynamic.datasource.master.name}?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=CTT
           driver-class-name: com.mysql.jdbc.Driver
-          username: twin
-          password: Twin#123
+          username: xltest
+          password: Xling#123
         slave: # 模拟从库，可根据自己需要修改
-          name: mini_twin
+          name: test_twin
           url: jdbc:mysql://dev.xlingdata.com:3306/${spring.datasource.dynamic.datasource.slave.name}?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=CTT
           driver-class-name: com.mysql.jdbc.Driver
-          username: twin
-          password: Twin#123
+          username: xltest
+          password: Xling#123
   # activiti 二进制文件储存 减小数据库的大小，与数据库名是一一对应的
   activiti:
     binary-rep: activiti-files/mini_twin
